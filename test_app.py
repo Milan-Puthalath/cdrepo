@@ -1,9 +1,12 @@
 
-def test_addition():
-    assert 2 + 3 == 5
+from flask import Flask
 
-def test_subtraction():
-    assert 5 - 2 == 3
+app = Flask(__name__)
 
-def test_string():
-    assert "flask".upper() == "FLASK"
+@app.route("/")
+def home():
+    return "Hello Flask!"
+
+if __name__ == "__main__":
+    app.run(debug=True)
+
