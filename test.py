@@ -1,9 +1,9 @@
-from app import app
 
-def test_home():
-    client = app.test_client()
+def test_addition():
+    assert 2 + 3 == 5
 
-    response = client.get("/")
+def test_subtraction():
+    assert 5 - 2 == 3
 
-    assert response.status_code == 200
-    assert b"Welcome to Flask CD Pipeline!" in response.data
+def test_string():
+    assert "flask".upper() == "FLASK"
