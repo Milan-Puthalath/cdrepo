@@ -1,9 +1,9 @@
 
 def test_addition():
-    assert 10 + 5 == 15
+    assert 2 + 3 == 5
 
 def test_subtraction():
-    assert 10 - 5 == 5
+    assert 5 - 2 == 3
 
 def test_string():
-    assert "hello".upper() == "HELLO"
+    assert "flask".upper() == "FLASK"
